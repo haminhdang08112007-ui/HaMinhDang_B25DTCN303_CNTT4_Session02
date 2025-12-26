@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Sinh Viên</title>
+    <style>
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-family: "Times New Roman", Times, serif;
+            background-color: white;
+        }
+        caption {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            font-weight: bold;
+        }
+        .section-header {
+            font-weight: bold;
+            background-color: #ffffff;
+        }
+        .total-row {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        /* Căn lề trái cho cột tên để giống mẫu hơn */
+        .name-col {
+            text-align: center;
+            width: 40%;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>QUẢN LÝ SINH VIÊN</caption>
+        <thead>
+            <tr>
+                <th style="width: 10%;">ID</th>
+                <th class="name-col">Họ và tên</th>
+                <th style="width: 15%;">Điểm</th>
+                <th style="width: 20%;">Xếp loại</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="section-header">
+                <td colspan="4">Khóa A</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Trần Xuân Sơn</td>
+                <td>7</td>
+                <td>Khá</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Nguyễn Xuân Sơn</td>
+                <td>8</td>
+                <td></td>
+            </tr>
+            
+            <tr class="section-header">
+                <td colspan="4">Khóa B</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Trịnh Xuân Sơn</td>
+                <td>5</td>
+                <td>Trung bình</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Hoàng Xuân Sơn</td>
+                <td>10</td>
+                <td>Giỏi</td>
+            </tr>
+            
+            <tr class="total-row">
+                <td colspan="2">TỔNG CỘNG</td>
+                <td>7.5</td>
+                <td>Khá</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
